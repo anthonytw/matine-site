@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://matine.anthonywertz.com/sitemap-index.xml
